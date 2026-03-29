@@ -1,0 +1,129 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plant Grid</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+    }
+
+    .container {
+      width: 60%;
+      margin: 30px auto;
+    }
+
+    .plant {
+      display: grid;
+      grid-template-columns: repeat(8, 1fr);
+      grid-template-rows: repeat(8, 5vw);
+      gap: 10px;
+    }
+
+    .plant figure {
+      overflow: hidden;
+      border-radius: 4px;
+    }
+
+    .plant_img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .plant_img {
+      grid-column: 1 / span 2;
+      grid-row: 1 / span 2;
+    }
+
+    .plant2_img {
+      grid-column: 3 / span 4;
+      grid-row: 1 /  span 2;
+    }
+
+    .plant3_img {
+      grid-column: 5 / span 8;
+      grid-row: 1 / span 5;
+    }
+
+    .plant4_img {
+      grid-column: 1 / span 4;
+      grid-row: 3 / span 5;
+    }
+
+    .plant5_img {
+      grid-column: 1 / span 4;
+      grid-row: 6 /span 8;
+    }
+
+    .plant6_img {
+      grid-column: 5 /span 8;
+      grid-row: 6 / span 8;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        width: 95%;
+      }
+
+      .plant {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+      }
+
+      .plant_img,
+      .plant2_img,
+      .plant3_img,
+      .plant4_img,
+      .plant5_img,
+      .plant6_img {
+        grid-column: auto;
+        grid-row: auto;
+        height: 220px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="plant">
+     
+        <img src="C:\Users\Dell\OneDrive\Desktop\pep_training\plant.jfif" class="plant_img" alt="Image 1">
+     
+
+      <div class="plant2_img">
+        <img src="C:\Users\Dell\OneDrive\Desktop\pep_training\plant2.jfif" class="plant_img" alt="Image 2">
+      </div>
+
+      <div class="plant3_img">
+        <img src="C:\Users\Dell\OneDrive\Desktop\pep_training\plant3.jfif" class="plant_img" alt="Image 3">
+      </div>
+
+      <div class="plant4_img">
+        <img src="C:\Users\Dell\OneDrive\Desktop\pep_training\plant4.jfif" class="plant_img" alt="Image 4">
+      </div>
+
+      <div class="plant5_img">
+        <img src="C:\Users\Dell\OneDrive\Desktop\pep_training\plant5.jfif" class="plant_img" alt="Image 5">
+      </div>
+
+      <div class="plant6_img">
+        <img src="C:\Users\Dell\OneDrive\Desktop\pep_training\plant6.jfif" class="plant_img" alt="Image 6">
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pic</title>
+
+    <style>
+        img {
+            width: 300px;
+            transition: transform 0.2s;
+        }
+
+     
+        img:hover {
+            animation: shake 0.5s;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(0px, 0px); }
+            25% { transform: translate(5px, 0px); }
+            50% { transform: translate(-5px, 0px); }
+            75% { transform: translate(5px, 0px); }
+            100% { transform: translate(0px, 0px); }
+        }
+    </style>
+</head>
+<body>
+
+    <img src="owl.jpg" alt="img">
+
+</body>
+</html>

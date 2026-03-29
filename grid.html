@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid</title>
+ 
+  <style>
+    *{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+.container
+{
+  border: 5px solid black;
+  margin:20px;
+  display: grid;
+  height: 500px;
+  grid-template:repeat(3,150px)/repeat(3,150px);/*1.grid columns and rows:
+
+without spillage
+grid-template-columns: repeat(3,minmax(150px,1fr));
+
+repeat
+grid-template-columns: repeat(3,150px);*/
+
+  /*gap:20px 40px;/*rows and coloums gap and one give means then for both */
+  /*justify-items: center; /*cover the center only can be start end also it is xaxis*/
+  /*align-items: stretch; /* cover the full box it is yaxis*/ 
+  place-content: center;
+}
+.grid-item{
+    color:black;
+    font-size:18px;
+    padding:16px;
+    text-align: center;
+}
+.box-1{background-color: #f1f449;}
+.box-2{background-color:#3498db;}
+.box-3{background-color: #2ecc71;}
+.box-4{background-color: #9b59b6;}
+.box-5{background-color:#34495e;}
+.box-6{background-color:#2980b9;}
+.box-7{background-color:#e74c3c;}
+.box-8{background-color: #d35400;}
+.box-9{background-color:#2c3e50;}
+
+.container{
+  
+
+
+
+
+}
+    @import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+</head>
+<body>
+  <div class="container">
+    <div class="grid-item box-1">Box-1</div>
+    <div class="grid-item box-2">Box-2</div>
+    <div class="grid-item box-3">Box-3</div>
+    <div class="grid-item box-4">Box-4</div>
+    <div class="grid-item box-5">Box-5</div>
+    <div class="grid-item box-6">Box-6</div>
+    <div class="grid-item box-7">Box-7</div>
+    <div class="grid-item box-8">Box-8</div>
+    <div class="grid-item box-9">Box-9</div>
+   </div>
+   
+</body>
+</html>

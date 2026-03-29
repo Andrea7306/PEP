@@ -1,0 +1,45 @@
+<html>
+<head>
+    <title>Form2</title>
+</head>
+
+<body>
+
+<label>Name</label><br>
+<input type="text" id="name" placeholder="enter username"><br><br>
+
+<label>Password</label><br>
+<input type="password" id="password" placeholder="enter password"><br><br>
+
+<p id="error" style="color:red;"></p>
+
+<button onclick="validateForm()">Submit</button>
+
+<script>
+function validateForm() {
+
+    let username = document.getElementById("name").value;
+    let password = document.getElementById("password").value;
+    let error = document.getElementById("error");
+
+    error.textContent = "";
+
+   
+    if (username.trim() === "") {
+        error.textContent = "Name cannot be empty";
+        return;
+    }
+
+   
+    if (password.length < 6) {
+        error.textContent = "Password must be more than 6 characters";
+        return;
+    }
+
+
+    alert("Submission success");
+}
+</script>
+
+</body>
+</html>
